@@ -6,7 +6,7 @@
   "author": "Nicolas Rouanne",
   "license": "MIT",
   "dependencies": {
-    "node-jose": "^1.1.1"
+    "node-jose": "^2.2.0"
   },
   "scripts": {
     "start": "node index.js"
